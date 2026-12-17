@@ -17,6 +17,8 @@ Do the tracks in order. Each one is a short list of todos and ends with a check 
 
 Each track is also an issue on this repo, so you can tick todos off as you go.
 
+Teachers: see [Teach the teachers](teach-the-teachers.md) for the certificate plan.
+
 ## Rules for every track
 
 - **Your accounts, your keys.** Never paste a password, private key or secret key into a chat, an issue or a file in the repo. Keys go in the host's settings (Vercel and Supabase both have a place for them).
