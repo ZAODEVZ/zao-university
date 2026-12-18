@@ -24,7 +24,7 @@ Teachers: see [Teach the teachers](teach-the-teachers.md) for the certificate pl
 - **Your accounts, your keys.** Never paste a password, private key or secret key into a chat, an issue or a file in the repo. Keys go in the host's settings (Vercel and Supabase both have a place for them).
 - **Free tiers first.** Everything here starts on the free plan.
 - **Ship small, then improve.** A plain page that's live beats a perfect one on your laptop.
-- **Stuck?** Ask in the ZAO Devz Telegram or at the weekly fractal.
+- **Stuck?** Ask in the ZAO CreatorZ Telegram or at the weekly fractal.
 
 ## Who it's for
 
